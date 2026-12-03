@@ -1,7 +1,7 @@
 {
   "name": "checkout-page",
-  "version": "1.1.0",
-  "description": "Create checkout pages, sell event tickets, collect form submissions, and manage customers, payments and subscriptions in your Checkout Page account. Payments go straight to your own Stripe account.",
+  "version": "1.1.1",
+  "description": "Create, update, and share checkout pages, events, and forms directly inside Cursor. Look up payments, bookings, subscriptions, and customers. Add attendees to events and send invoices. Payments go straight to your own Stripe account.",
   "author": {
     "name": "Checkout Page",
     "email": "support@checkoutpage.com"
