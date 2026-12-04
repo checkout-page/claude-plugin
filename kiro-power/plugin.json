@@ -1,0 +1,15 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "checkout-page",
+  "version": "1.2.0",
+  "description": "Create and run checkout pages, events and forms on your own Stripe account, and look up payments, bookings, subscriptions and customers.",
+  "author": {
+    "name": "Checkout Page",
+    "email": "support@checkoutpage.com",
+    "url": "https://checkoutpage.com"
+  },
+  "homepage": "https://checkoutpage.com/mcp",
+  "repository": "https://github.com/checkout-page/claude-plugin",
+  "license": "MIT",
+  "keywords": ["checkout", "checkout page", "payments", "stripe", "events", "tickets", "registration", "forms", "coupons", "subscriptions", "sell online"]
+}

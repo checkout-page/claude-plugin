@@ -58,6 +58,10 @@ npx skills add checkout-page/claude-plugin
 
 The full tool list is at [checkoutpage.com/docs/build/mcp](https://checkoutpage.com/docs/build/mcp).
 
+## Kiro
+
+The `kiro-power` folder is a Kiro power in the Agent Plugins format. In Kiro, open Powers, choose Add Custom Power, then Import power from GitHub, and use `https://github.com/checkout-page/claude-plugin/tree/main/kiro-power`.
+
 ## Try it locally
 
 ```
@@ -68,3 +72,5 @@ claude --plugin-dir ./claude-plugin
 ## Support
 
 Email [support@checkoutpage.com](mailto:support@checkoutpage.com) or use the chat inside the dashboard.
+
+Privacy policy: https://checkoutpage.com/privacy-policy
