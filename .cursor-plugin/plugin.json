@@ -1,6 +1,6 @@
 {
   "name": "checkout-page",
-  "version": "1.1.1",
+  "version": "1.2.0",
   "description": "Create, update, and share checkout pages, events, and forms directly inside Cursor. Look up payments, bookings, subscriptions, and customers. Add attendees to events and send invoices. Payments go straight to your own Stripe account.",
   "author": {
     "name": "Checkout Page",
