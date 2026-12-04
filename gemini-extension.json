@@ -1,0 +1,11 @@
+{
+  "name": "checkout-page",
+  "version": "1.2.0",
+  "description": "Create and run checkout pages, events and forms on your own Stripe account, and look up payments, bookings, subscriptions and customers.",
+  "mcpServers": {
+    "checkout-page": {
+      "httpUrl": "https://mcp.checkoutpage.com"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}

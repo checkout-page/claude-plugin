@@ -29,6 +29,22 @@ Install Checkout Page from the Cursor Marketplace, or add it by hand in `~/.curs
 
 Cursor opens your browser to sign in with your Checkout Page account.
 
+## Gemini CLI
+
+```
+gemini extensions install https://github.com/checkout-page/claude-plugin
+```
+
+Gemini CLI opens your browser to sign in with your Checkout Page account.
+
+## Agent skill
+
+`skills/checkout-page/SKILL.md` teaches an agent how to use the Checkout Page tools. Install it in any agent that reads skills:
+
+```
+npx skills add checkout-page/claude-plugin
+```
+
 ## What you can do
 
 - List, create and update checkout pages, and update their products and prices
